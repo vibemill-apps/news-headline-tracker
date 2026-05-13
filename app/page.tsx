@@ -22,7 +22,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-[#faf8f5] text-[#1a1a1a] font-serif">
-      <article className="mx-auto max-w-[640px] px-4 py-12">
+      <article className="mx-auto max-w-[640px] px-3 py-12">
         <Hero story={stories[0]} />
         <Narrative story={stories[0]} onCite={openCitation} />
         <div className="my-16 border-t border-[#d4c9b8]" />
